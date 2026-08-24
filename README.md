@@ -6,9 +6,19 @@
 </p>
 
 <p align="center">
-  <a href="https://rendergames.tilda.ws/"><img src="https://img.shields.io/badge/Website-rendergames.tilda.ws-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://rendergames.ru/"><img src="https://img.shields.io/badge/Website-rendergames.ru-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://t.me/zametkirendergm"><img src="https://img.shields.io/badge/Telegram-@zametkirendergm-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Location-Moscow-6E5494?style=for-the-badge&logo=googlemaps&logoColor=white" />
+</p>
+
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/avatar_matrix_dark.gif">
+    <source media="(prefers-color-scheme: light)" srcset="assets/avatar_matrix_light.gif">
+    <img src="assets/avatar_matrix_dark.gif" width="480" alt="matrix avatar" />
+  </picture>
 </p>
 
 ---
@@ -53,14 +63,14 @@
 |---|---|---|
 | [FontMaster](https://github.com/MihailKashintsev/FontMaster) | TypeScript | Draw, trace, and export your own fonts — a cross-platform type design app |
 | [meshdiag](https://github.com/MihailKashintsev/meshdiag) | Go | Live terminal dashboard for your local network — ping sweep, port scan, Bubbletea TUI |
-| [Rlink](https://github.com/MihailKashintsev/Rlink) | Dart | — |
-| [lesson-recorder](https://github.com/MihailKashintsev/lesson-recorder) | Python | — |
-| [SchoolSchedule](https://github.com/MihailKashintsev/SchoolSchedule) | C# | — |
-| [searchcopy](https://github.com/MihailKashintsev/searchcopy) | HTML | — |
+| [Rlink](https://github.com/MihailKashintsev/Rlink) | Dart | Кросс-платформенный мессенджер: Bluetooth-mesh + relay вместо интернета, идентичность на Ed25519 без номера телефона |
+| [lesson-recorder](https://github.com/MihailKashintsev/lesson-recorder) | Python | Десктоп-приложение (PyQt6): пишет лекции/созвоны и офлайн через Whisper делает транскрипт и конспект |
+| [SchoolSchedule](https://github.com/MihailKashintsev/SchoolSchedule) | C# | Kiosk-приложение для сенсорных моноблоков в школах, проект команды RENDERGAMES |
+| [searchcopy](https://github.com/MihailKashintsev/searchcopy) | HTML | Десктоп-шпаргалка (Tauri + React): поиск формул и сниппетов с копированием в один клик |
 
 ---
 
 <p align="center">
   <a href="https://t.me/zametkirendergm">Telegram</a> ·
-  <a href="https://rendergames.tilda.ws/">Website</a>
+  <a href="https://rendergames.ru/">Website</a>
 </p>
